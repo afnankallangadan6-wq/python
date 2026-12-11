@@ -1,0 +1,12 @@
+# def greet(name,age):
+#     print(f"my name is {name} and i am {age} year old")
+
+# greet ("jhon",25)
+# greet("ajml",59)
+
+# def greet():
+#     print("hello world")
+
+# greet()
+
+def
